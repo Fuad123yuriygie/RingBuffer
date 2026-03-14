@@ -1,0 +1,23 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+
+# VS Code
+.vscode/
+
+# Build system
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+.cache/
+node_modules/
+dist/
